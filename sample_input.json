@@ -1,0 +1,9 @@
+{
+  "enzyme_sequence": "MNNRITPLVAAAVAGGTGKTALTIQLIQNHFVDEYDPTIEDSYRKQVVIDGETCLLDILDTAGQEEYSAMRDQYMRTGEGFLCVFAINNTKSFEDIHQYREQIKRVKAKS",
+  "substrate_panels": [
+    "CC(=O)O",
+    "CCO",
+    "CC(C)O"
+  ],
+  "protein_structure": "/path/to/optional_structure.pdb"
+}
